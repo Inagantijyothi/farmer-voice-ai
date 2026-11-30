@@ -1,0 +1,10 @@
+
+services:
+  farmer-voice-ai:
+    build: .
+    container_name: farmer-voice-ai
+    ports:
+      - "8080:8080"
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
+    restart: unless-stopped
